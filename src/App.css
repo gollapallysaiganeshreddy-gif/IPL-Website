@@ -1,0 +1,341 @@
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#3b0610,#e11d2e);
+color:white;
+margin:0;
+min-height:100vh;
+}
+
+#root{
+min-height:100vh;
+}
+
+.app-shell{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+}
+
+.app-content{
+flex:1;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:15px;
+background:#5b0612;
+}
+
+.nav-links a{
+margin:10px;
+color:white;
+text-decoration:none;
+}
+
+.container{
+padding:30px;
+text-align:center;
+}
+
+.search-bar-wrapper{
+margin:20px auto 28px;
+max-width:360px;
+}
+
+.search-input{
+width:100%;
+padding:12px 16px;
+border:none;
+border-radius:999px;
+font-size:16px;
+outline:none;
+box-sizing:border-box;
+background:white;
+color:#0a1a44;
+box-shadow:0 8px 24px rgba(0,0,0,0.18);
+}
+
+.search-input::placeholder{
+color:#5c6784;
+}
+
+.search-empty{
+margin-top:24px;
+font-size:18px;
+}
+
+.grid{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.team-card{
+background:white;
+color:black;
+padding:20px;
+border-radius:10px;
+width:200px;
+}
+
+.team-logo{
+width:80px;
+height:80px;
+}
+
+.player-card{
+background:white;
+color:black;
+padding:15px;
+border-radius:10px;
+width:180px;
+overflow:hidden;
+}
+
+.player-card h3{
+margin:0 0 12px;
+}
+
+.player-image{
+width:100%;
+height:180px;
+background:linear-gradient(180deg,#f6f0c6,#ffffff);
+border-radius:8px;
+margin-bottom:12px;
+}
+
+.feature-toggle{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+margin-top:4px;
+cursor:pointer;
+font-size:13px;
+font-weight:600;
+color:#0a1a44;
+}
+
+.feature-toggle input{
+display:none;
+}
+
+.feature-slider{
+position:relative;
+width:42px;
+height:22px;
+background:#c8cfdd;
+border-radius:999px;
+transition:background 0.2s ease;
+flex-shrink:0;
+}
+
+.feature-slider::after{
+content:"";
+position:absolute;
+top:3px;
+left:3px;
+width:16px;
+height:16px;
+background:white;
+border-radius:50%;
+transition:transform 0.2s ease;
+box-shadow:0 2px 6px rgba(0,0,0,0.2);
+}
+
+.feature-toggle input:checked + .feature-slider{
+background:#0a1a44;
+}
+
+.feature-toggle input:checked + .feature-slider::after{
+transform:translateX(20px);
+}
+
+.player-features{
+margin-top:12px;
+padding-top:10px;
+border-top:1px solid #d9dfeb;
+text-align:left;
+}
+
+.player-features p{
+margin:6px 0;
+font-size:14px;
+}
+
+table{
+margin:auto;
+background:white;
+color:black;
+border-collapse:collapse;
+}
+
+th,td{
+padding:10px 20px;
+border:1px solid black;
+}
+.home-buttons{
+margin-top:20px;
+}
+
+.home-btn{
+margin:10px;
+padding:10px 20px;
+background:#e11d2e;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.home-btn:hover{
+background:#7a0b19;
+}
+
+.ticket-page{
+max-width:1100px;
+margin:auto;
+}
+
+.ticket-hero{
+max-width:720px;
+margin:0 auto 28px;
+padding:24px;
+border-radius:22px;
+background:linear-gradient(135deg,rgba(225,29,46,0.92),rgba(91,6,18,0.92));
+box-shadow:0 18px 45px rgba(0,0,0,0.22);
+}
+
+.ticket-kicker{
+margin:0;
+text-transform:uppercase;
+letter-spacing:2px;
+font-size:13px;
+font-weight:bold;
+color:#ffd6dc;
+}
+
+.ticket-layout{
+display:grid;
+grid-template-columns:1.1fr 0.9fr;
+gap:24px;
+align-items:start;
+}
+
+.ticket-form,
+.ticket-summary{
+background:linear-gradient(145deg,#fff8f9,#ffe5e9);
+color:#5b0612;
+padding:24px;
+border-radius:18px;
+box-shadow:0 16px 35px rgba(59,6,16,0.32);
+text-align:left;
+border:2px solid rgba(225,29,46,0.35);
+}
+
+.ticket-summary{
+background:linear-gradient(145deg,#7a0b19,#e11d2e);
+color:white;
+}
+
+.ticket-form{
+display:grid;
+gap:16px;
+}
+
+.ticket-form label{
+display:grid;
+gap:8px;
+font-weight:bold;
+}
+
+.ticket-form input,
+.ticket-form select{
+padding:12px 14px;
+border:1px solid #f2a0aa;
+border-radius:10px;
+font-size:15px;
+color:#5b0612;
+background:white;
+}
+
+.book-btn{
+padding:13px 18px;
+background:linear-gradient(135deg,#e11d2e,#7a0b19);
+color:white;
+border:none;
+border-radius:10px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.book-btn:hover{
+background:linear-gradient(135deg,#7a0b19,#3b0610);
+}
+
+.ticket-summary h2{
+margin-top:0;
+}
+
+.ticket-summary p{
+line-height:1.5;
+}
+
+.ticket-summary span{
+font-weight:bold;
+}
+
+.ticket-summary h3{
+margin-top:20px;
+padding-top:16px;
+border-top:1px solid rgba(255,255,255,0.35);
+font-size:24px;
+}
+
+.booking-success{
+margin-top:18px;
+padding:14px;
+border-radius:12px;
+background:white;
+color:#7a0b19;
+}
+
+.booking-success p{
+margin-bottom:0;
+}
+
+.featured-teams{
+margin-top:30px;
+}
+
+.footer{
+padding:18px;
+text-align:center;
+background:rgba(91,6,18,0.9);
+border-top:1px solid rgba(255,255,255,0.15);
+}
+
+.footer p{
+margin:4px 0;
+}
+
+@media (max-width:760px){
+.navbar{
+flex-direction:column;
+gap:10px;
+text-align:center;
+}
+
+.nav-links{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.ticket-layout{
+grid-template-columns:1fr;
+}
+}
